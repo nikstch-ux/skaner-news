@@ -1,15 +1,15 @@
-# Market News — Friday December 11 2026 — 12:59 AM CT
+# Market News — Saturday December 12 2026 — 12:57 AM CT
 
-**SPY** $703.5  -3.33%  |  **VIX** 26.23  |  **Regime** CAUTION ⚠  |  **Portfolio P&L** +$0  |  **Positions** 0
+**SPY** $705.29  +0.52%  |  **VIX** 23.25  |  **Regime** CAUTION ⚠  |  **Portfolio P&L** +$0  |  **Positions** 0
 
 ## MARKET ALERTS — 7 priority stories
-- [Private equity in your 401(k)? Trump says yes. Warren Buffett said no.](https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories) — *MarketWatch 4:26 PM CT*
-- [Skydance strikes exclusive partnership with James Cameron’s Lightstorm](https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html) — *CNBC 2:48 PM CT*
-- [Here's the inflation breakdown for November 2026 — in one chart](https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html) — *CNBC 1:05 PM CT*
-- [Quantumania: How quantum computers work and why they could threaten digital security](https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html) — *CNBC 12:02 AM CT*
-- [Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’](https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html) — *CNBC 11:06 AM CT*
-- [U.S. House advances resolution to halt Iran war as government shutdown looms](https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html) — *CNBC 10:27 PM CT*
-- [Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html) — *CNBC 10:27 PM CT*
+- [Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider](https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html) — *CNBC 3:41 PM CT*
+- [U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue](https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html) — *CNBC 2:23 PM CT*
+- [Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html) — *CNBC 1:58 PM CT*
+- [Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html) — *CNBC 1:52 PM CT*
+- [OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model](https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html) — *CNBC 1:00 PM CT*
+- [Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine](https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html) — *CNBC 12:05 PM CT*
+- [Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts](https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html) — *CNBC 11:05 AM CT*
 
 
 ---
@@ -20,70 +20,71 @@
 ---
 ## Market Pulse
 
-### SPY  $703.5  -3.33%
-- [Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027](https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-says-043005391.html) — *Benzinga 10:30 PM CT*
-- [S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus](https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-risks-around-ai-funding-emerge-amid-bets-for-more-rate-hikes-nvda-afrm-hims-cat-in-focus/cN5FqyUR9Ua) — *Stocktwits 6:12 PM CT*
-- [Jim Cramer Says Wall Street Keeps Underestimating Fed Chair Kevin Warsh](https://247wallst.com/investing/2026/12/10/jim-cramer-says-wall-street-keeps-underestimating-fed-chair-kevin-warsh/) — *24/7 Wall St. 4:07 PM CT*
+### SPY  $705.29  +0.52%
+- [Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500](https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/) — *24/7 Wall St. 1:33 PM CT*
+- [Skydance Stock Was the S&P 500’s Best on a Brutal Day, and an Insider Is Buying](https://247wallst.com/investing/2026/12/11/skydance-stock-was-the-sp-500s-best-on-a-brutal-day-and-an-insider-is-buying/) — *24/7 Wall St. 1:08 PM CT*
+- [How Long Did 27 Market Sell-Offs Last?](https://www.trefis.com/stock/spy/articles/633813/how-long-did-27-market-sell-offs-last/2026-12-11) — *Trefis 11:26 AM CT*
 
-### QQQ  $632.6  -3.68%
-- [Jim Cramer Warns Being Aggressive ‘Will Crush You’ After Kevin Warsh Hikes Rates: ‘Fooling Around on Margin’ Need ‘a Real Good Reason’](https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-being-aggressive-043333181.html) — *Benzinga 10:33 PM CT*
-- [If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today](https://www.fool.com/investing/2026/12/10/if-you-d-invested-10000-in-qqq-10-years-ago-heres-how-much-you-d-have-today/) — *Motley Fool 7:35 PM CT*
-- [Invesco QQQ Is Set to Add Anthropic on Dec. 21. I Don't Think That's a Reason to Buy the Fund.](https://www.fool.com/investing/2026/12/10/invesco-qqq-is-set-to-add-anthropic-on-dec-21-i-don-t-think-that-s-a-reason-to-buy-the-fund/) — *Motley Fool 6:58 PM CT*
+### QQQ  $640.57  +1.92%
+- [Anthropic Is Joining the Nasdaq 100. Who Else Will Make the Cut?](https://www.barrons.com/articles/anthropic-nasdaq-100-stock-additions-7a4e0f00?siteid=yhoof2&yptr=yahoo) — *Barrons.com 4:24 PM CT*
+- [Here's Where Wall Street Analysts Think QQQ Is Headed Next Year](https://www.fool.com/investing/2026/12/11/where-wall-street-analysts-think-qqq-is-headed-next-year/) — *Motley Fool 1:22 PM CT*
+- [Exchange-Traded Funds Higher as US Equities Advance After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181454732.html) — *MT Newswires 12:14 PM CT*
 
-### VIX  $26.23  +26.65%
-- [Dollar, Volatility Rise Amid Market Selloff](https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/dollar-vix-rise-amid-market-selloff-3Z4UhFf0BjjXr2Oa0tpA?siteid=yhoof2&yptr=yahoo) — *The Wall Street Journal 4:24 PM CT*
-- [Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street](https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html) — *Yahoo Finance 11:52 AM CT*
-- [Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns](https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html) — *Yahoo Finance 6:45 AM CT*
+### VIX  $23.25  -11.43%
+- [Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes](https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-plunges-5-175-164057460.html) — *GuruFocus.com 10:40 AM CT*
+- [‘Fear Gauge’ Spikes as Markets Test Correction Levels](https://www.barrons.com/livecoverage/stock-market-news-today-121126/card/wall-street-selloff-stokes-fear-gauge-spike-as-markets-test-correction-levels-LqmgqBtfVMSV1xWiHI5A?siteid=yhoof2&yptr=yahoo) — *Barrons.com 5:25 AM CT*
 
-### SMH  $413.49  -6.56%
+### SMH  $427.03  +3.86%
+- [Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging](https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html) — *TipRanks 3:12 PM CT*
+- [AI, Oil Views Undergird Wall Street Pre-Bell; Asia, Europe Down](https://finance.yahoo.com/markets/articles/ai-oil-views-undergird-wall-111151803.html) — *MT Newswires 5:11 AM CT*
 
-### XLK  $154.2  -4.84%
-- [Sector Update: Tech Stocks Drop Late Afternoon](https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-drop-afternoon-204039302.html) — *MT Newswires 2:40 PM CT*
-- [Sector Update: Tech Stocks Fall Thursday Afternoon](https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-thursday-182734855.html) — *MT Newswires 12:27 PM CT*
-- [Stock Market News for Dec 10, 2026](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-10-132300641.html) — *Zacks 7:23 AM CT*
+### XLK  $156.07  +1.85%
+- [Sector Update: Tech Stocks Gain Friday Afternoon](https://finance.yahoo.com/technology/articles/sector-tech-stocks-gain-friday-183526096.html) — *MT Newswires 12:35 PM CT*
+- [Baker Hughes Stock: Is BKR Underperforming the Energy Sector?](https://www.barchart.com/story/news/9245753/baker-hughes-stock-is-bkr-underperforming-the-energy-sector) — *Barchart 10:11 AM CT*
+- [Stock Market News for Dec 11, 2026](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-11-132900064.html) — *Zacks 7:29 AM CT*
 
 ---
 ## AI / Semiconductor Sector
 
-### NVDA  $125.57  -8.28%
-- [Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry](https://finance.yahoo.com/video/palantirs-alex-karp-praises-nvidia-ceo-jensen-huang-as-a-titan-of-ai-industry-220944735.html) — *Yahoo Finance Video 4:09 PM CT*
-- [Could Washington's AI pushback end up hindering open-weight models?](https://finance.yahoo.com/video/could-washingtons-ai-pushback-end-up-hindering-open-weight-models-220504392.html) — *Yahoo Finance Video 4:05 PM CT*
-- [Nvidia's 'fourfold' developments are driving the tech sell-off: Strategist](https://finance.yahoo.com/video/nvidias-fourfold-developments-are-driving-the-tech-sell-off-strategist-220129751.html) — *Yahoo Finance Video 4:01 PM CT*
+### NVDA  $127.53  +2.27%
+- [Anthropic is winning as cracks emerge in the AI boom](https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html) — *Yahoo Finance Video 4:13 PM CT*
+- [AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game](https://finance.yahoo.com/video/ai-leaders-are-failing-and-the-build-out-is-slow-nvidias-role-in-the-ai-game-184630606.html) — *Yahoo Finance Video 12:46 PM CT*
+- [AI leaders are running the 'worst PR campaign I have ever seen,' analyst says](https://finance.yahoo.com/video/ai-leaders-are-running-the-worst-pr-campaign-i-have-ever-seen-analyst-says-183656227.html) — *Yahoo Finance Video 12:36 PM CT*
 
-### AMD  $407.45  -8.35%
-- [Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships](https://finance.yahoo.com/technology/ai/articles/schneider-electric-enxtpa-su-deepens-032254487.html) — *Simply Wall St. 9:22 PM CT*
-- [AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720](https://www.tikr.com/blog/amd-lost-17-in-a-week-on-ai-spending-fears-citi-still-sees-720?ref=yahoofinance&tlnk=yf-261210-cp6c7v9j) — *TIKR 5:16 PM CT*
-- [Citi’s $90 Target Says Intel’s 63% Plunge Went Too Far. It All Comes Down to 2028](https://www.tikr.com/blog/citis-90-target-says-intels-63-plunge-went-too-far-it-all-comes-down-to-2028?ref=yahoofinance&tlnk=yf-261210-6hcv3x42) — *TIKR 4:54 PM CT*
+### AMD  $420.28  +4.13%
+- [Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup](https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-lands-202019537.html) — *Simply Wall St. 2:20 PM CT*
+- [AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?](https://247wallst.com/investing/2026/12/11/amd-is-down-19-in-a-month-as-nvidias-turmoil-hits-ai-chip-stocks-what-will-it-take-to-get-amd-stock-back-to-500/) — *24/7 Wall St. 2:09 PM CT*
+- [Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside](https://www.tikr.com/blog/chip-earnings-estimates-are-just-too-high-for-2027-per-a-closing-bell-guest-nvidia-and-amd-have-more-downside?ref=yahoofinance&tlnk=yf-261211-43qg7f24) — *TIKR 1:20 PM CT*
 
-### TSM  $324.26  -6.76%
-- [Asia stocks tumble as AI funding fears hammer chipmakers](https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html) — *Investing.com 9:46 PM CT*
-- [Taiwan Semiconductor Manufacturing (TSM) is One of the Most Interesting Trillion Dollar Picks](https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-one-024810210.html) — *Insider Monkey 8:48 PM CT*
-- [TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks](https://stocktwits.com/news-articles/markets/equity/tsla-spcx-terafab-samsung-tsmc-chip-talent-gary-black-merger-talks-returning-weeks/cN5FHTVR9US) — *Stocktwits 8:47 PM CT*
+### TSM  $330.97  +2.69%
+- [TSMC (TSM) Exceeds Market Returns: Some Facts to Consider](https://finance.yahoo.com/markets/stocks/articles/tsmc-tsm-exceeds-market-returns-214503201.html) — *Zacks 3:45 PM CT*
+- [Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix](https://www.tikr.com/blog/custom-hbm-brings-higher-value-higher-margins-says-microns-ceo-bernsteins-downgrade-judges-todays-mix?ref=yahoofinance&tlnk=yf-261211-gmwvx72p) — *TIKR 1:20 PM CT*
+- [TSMC Stocks Fall 5.03% Even as November Revenue Jumps 63.5% From Last Year](https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-5-03-173223926.html) — *GuruFocus.com 11:32 AM CT*
 
-### MRVL  $145.17  -7.36%
-- [Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance](https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/) — *Motley Fool 5:02 PM CT*
-- [Marvell Sinks 6% on Nvidia’s Neocloud Warning; CEO Says Demand Isn’t Slowing](https://www.tikr.com/blog/marvell-sinks-6-on-nvidias-neocloud-warning-ceo-says-demand-isnt-slowing?ref=yahoofinance&tlnk=yf-261210-j4hm4gf9) — *TIKR 3:21 PM CT*
-- [Credo Sinks 8% as Ciena’s Earnings Miss Deepens AI Networking Selloff: Barclays Sees “Endless Pessimism”](https://www.tikr.com/blog/credo-sinks-8-as-cienas-earnings-miss-deepens-ai-networking-selloff-barclays-sees-endless-pessimism?ref=yahoofinance&tlnk=yf-261210-fjcvcvqx) — *TIKR 2:59 PM CT*
+### MRVL  $148.86  +4.24%
+- [Marvell Technology (MRVL) Tests Its AI Story On A Valuation That Still Looks Cheap](https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-tests-ai-211357128.html) — *Simply Wall St. 3:13 PM CT*
+- [Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue “Increased 245% Year-Over-Year”](https://www.tikr.com/blog/coherent-soars-5-as-broadcom-ceo-says-ai-chip-revenue-increased-245-year-over-year?ref=yahoofinance&tlnk=yf-261211-9x4fvmmj) — *TIKR 1:51 PM CT*
+- [Broadcom Soars 9% in Chip Rebound as Analyst Eyes Mystery Customer: “Perhaps the Fifth Is xAI”](https://www.tikr.com/blog/broadcom-soars-9-in-chip-rebound-as-analyst-eyes-mystery-customer-perhaps-the-fifth-is-xai?ref=yahoofinance&tlnk=yf-261211-gmxqw97v) — *TIKR 1:40 PM CT*
 
-### AVGO  $322.66  -2.07%
-- [Broadcom stock pares gains as BofA cuts price target on 2028 AI spending concerns](https://finance.yahoo.com/technology/article/broadcom-stock-pares-gains-as-bofa-cuts-price-target-on-2028-ai-spending-concerns-154018948.html) — *Yahoo Finance 9:40 AM CT*
-- [Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom](https://finance.yahoo.com/video/decoding-the-fed-rate-decision-and-sozzis-bottom-lines-for-nvidia-and-broadcom-151028190.html) — *Yahoo Finance Video 9:10 AM CT*
-- [Q4 earnings roundup: Broadcom and Adobe both beat estimates](https://finance.yahoo.com/video/q4-earnings-roundup-broadcom-and-adobe-both-beat-estimates-150502605.html) — *Yahoo Finance Video 9:05 AM CT*
+### AVGO  $350.8  +10.48%
+- [Nvidia vs. Broadcom: Which chip stock do you want in your portfolio?](https://finance.yahoo.com/video/nvidia-vs-broadcom-which-chip-stock-do-you-want-in-your-portfolio-150200383.html) — *Yahoo Finance Video 9:02 AM CT*
+- [Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons](https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-shares-soar-investors-023705008.html) — *Insider Monkey 8:37 PM CT*
+- [Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x](https://www.tikr.com/blog/opinion-21x-earnings-would-put-alphabet-stock-back-at-399-its-5-year-average-is-22x?ref=yahoofinance&tlnk=yf-261211-29p3jvq5) — *TIKR 5:50 PM CT*
 
 ---
 ## Market Headlines  *(Reuters · MarketWatch · CNBC)*
-- [Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap](https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html) — *CNBC 7:35 PM CT*
-- [Costco keeps its comeback alive, and we’re raising our price target after a solid quarter](https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html) — *CNBC 7:16 PM CT*
-- [Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs](https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html) — *CNBC 6:56 PM CT*
-- [White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing](https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html) — *CNBC 6:22 PM CT*
-- [GameStop’s stock drops 13% after the company proposes more than doubling its share count](https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories) — *MarketWatch 6:16 PM CT*
-- [Cramer's lightning round: Buy Nextpower](https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html) — *CNBC 5:50 PM CT*
-- [Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity](https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html) — *CNBC 5:43 PM CT*
-- [Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out](https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories) — *MarketWatch 5:32 PM CT*
-- [Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'](https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html) — *CNBC 5:09 PM CT*
-- [U.S. consumer prices dip in November, but annual rate still 3.7%](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html) — *CNBC 4:57 PM CT*
-- [Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing](https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html) — *CNBC 4:53 PM CT*
-- [Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?](https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories) — *MarketWatch 4:45 PM CT*
+- [Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates](https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html) — *CNBC 9:29 AM CT*
+- [‘Tis the season for cord adding. Why are some TV viewers plugging back in now?](https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html) — *CNBC 9:18 AM CT*
+- [Who is Gadi Eisenkot, Israel’s new prime minister?](https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html) — *CNBC 8:28 AM CT*
+- [Senate passes funding bill, averting government shutdown with hours to spare](https://www.cnbc.com/2026/12/11/government-shutdown-senate.html) — *CNBC 8:05 PM CT*
+- [Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds](https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html) — *CNBC 6:59 AM CT*
+- [Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada](https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html) — *CNBC 6:45 PM CT*
+- [Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing](https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html) — *CNBC 6:42 AM CT*
+- [Last-mile delivery companies gain ground as retailers diversify carriers](https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html) — *CNBC 6:00 AM CT*
+- [Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups](https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html) — *CNBC 5:39 PM CT*
+- [Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens](https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html) — *CNBC 4:29 PM CT*
+- [FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity](https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html) — *CNBC 3:43 PM CT*
+- [Principal outage: What to know as millions of customers can’t access 401(k)s](https://www.cnbc.com/2026/12/09/principal-outage-account-access.html) — *CNBC 3:42 PM CT*
 
 ---
-*Generated 2026-12-11 00:59 CT | last 24h | sources: yfinance + Reuters/MarketWatch/CNBC*
+*Generated 2026-12-12 00:57 CT | last 24h | sources: yfinance + Reuters/MarketWatch/CNBC*
