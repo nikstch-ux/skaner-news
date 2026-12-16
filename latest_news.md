@@ -1,15 +1,16 @@
-# Market News — Tuesday December 15 2026 — 05:13 AM CT
+# Market News — Wednesday December 16 2026 — 12:55 AM CT
 
-**SPY** $697.43  -0.38%  |  **VIX** 24.01  |  **Regime** CAUTION ⚠  |  **Portfolio P&L** +$0  |  **Positions** 0
+**SPY** $688.57  -1.68%  |  **VIX** 25.4  |  **Regime** CAUTION ⚠  |  **Portfolio P&L** +$0  |  **Positions** 0
 
-## MARKET ALERTS — 7 priority stories
-- [Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant](https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html) — *CNBC 5:00 AM CT*
-- [Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part](https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories) — *MarketWatch 4:30 AM CT*
-- [JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook](https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories) — *MarketWatch 4:16 AM CT*
-- [Western leaders confront Putin over Ukraine war at Trump’s G20 summit](https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html) — *CNBC 4:15 AM CT*
-- [Why Oracle’s earnings beat could bring good news for the AI trade](https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories) — *MarketWatch 3:34 AM CT*
-- [Texas data centers could triple state electric grid demand and take up land nearly the size of Austin](https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html) — *CNBC 3:28 PM CT*
-- [OpenAI rolls out AI that lets users control a computer by talking to it](https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html) — *CNBC 2:12 PM CT*
+## MARKET ALERTS — 8 priority stories
+- [Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will](https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories) — *MarketWatch 8:00 PM CT*
+- [AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million](https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html) — *CNBC 7:30 AM CT*
+- [Warren Buffett’s will: Radical transparency or TMI?](https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories) — *MarketWatch 4:48 PM CT*
+- [New York Fed President Williams points to more rate hikes, cites AI's impact](https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html) — *CNBC 2:34 PM CT*
+- [Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading](https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html) — *CNBC 2:25 PM CT*
+- [Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory](https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html) — *CNBC 1:25 PM CT*
+- [Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant](https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html) — *CNBC 12:28 PM CT*
+- [Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war](https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html) — *CNBC 11:00 PM CT*
 
 
 ---
@@ -20,71 +21,69 @@
 ---
 ## Market Pulse
 
-### SPY  $697.43  -0.38%
-- [A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio](https://247wallst.com/personal-finance/2026/12/14/a-64-year-old-retiree-went-into-2008-with-15-of-her-500000-in-gold-stocks-fell-37-her-gold-rose-and-she-finished-31298-ahead-of-an-all-stock-portfolio/) — *24/7 Wall St. 10:23 PM CT*
-- [Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall](https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/) — *24/7 Wall St. 6:07 PM CT*
-- [Jim Cramer Has a Blunt Message for Buy-and-Hold Investors: ‘It’s Just Lazy’](https://247wallst.com/investing/2026/12/14/jim-cramer-has-a-blunt-message-for-buy-and-hold-investors-its-just-lazy/) — *24/7 Wall St. 4:07 PM CT*
+### SPY  $688.57  -1.68%
+- [Tom Sosnoff Says 20 Years of Stock Market Gains May Have 'Messed Everybody Up,' Questions Whether Investors Have Forgotten How Markets Fall](https://finance.yahoo.com/markets/stocks/articles/tom-sosnoff-says-20-years-023004731.html) — *Benzinga 8:30 PM CT*
+- [An Unusual Market Signal Recently Flashed For Just The 3rd Time Since 2020, Per Tom Lee. The Last Two “Times You Wanted To Be Buying The Market Hand Over Fist.”](https://247wallst.com/investing/2026/12/15/an-unusual-market-signal-recently-flashed-for-just-the-3rd-time-since-2020-per-tom-lee-the-last-two-times-you-wanted-to-be-buying-the-market-hand-over-fist/) — *24/7 Wall St. 6:37 PM CT*
+- [The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can’t](https://247wallst.com/investing/2026/12/15/the-wsj-found-a-55-year-old-with-80-in-stocks-at-55-you-can-ride-out-an-ai-crash-at-63-you-cant/) — *24/7 Wall St. 3:19 PM CT*
 
-### QQQ  $631.8  -0.45%
-- [Vanguard’s Top Economist Told the WSJ You May Be “Sitting on Too Much Risk.” Here’s the 5-Minute Check](https://247wallst.com/investing/2026/12/15/vanguards-top-economist-told-the-wsj-you-may-be-sitting-on-too-much-risk-heres-the-5-minute-check/) — *24/7 Wall St. 3:47 AM CT*
-- [Exchange-Traded Funds Fall as US Equities Decline After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-fall-us-181356998.html) — *MT Newswires 12:13 PM CT*
-- [HSBC Drops Bold S&P 500 Forecast for 2027](https://finance.yahoo.com/markets/stocks/articles/hsbc-drops-bold-p-500-174722631.html) — *GuruFocus.com 11:47 AM CT*
+### QQQ  $626.53  -1.38%
+- [Nasdaq-100 Flashes 'Death Cross' Signal. Is It Time To Flee The Stock Market?](https://www.investors.com/news/nasdaq-100-death-cross/?src=A00220&yptr=yahoo) — *Investor's Business Daily 12:35 PM CT*
+- [Exchange-Traded Funds Fall as US Equities Decline After Midday](https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-fall-us-181653315.html) — *MT Newswires 12:16 PM CT*
+- [Nvidia Just Introduced Buy Now, Pay Later to the AI Boom. That’s Not a Good Sign for Wall Street.](https://247wallst.com/investing/2026/12/15/nvidia-just-introduced-buy-now-pay-later-to-the-ai-boom-thats-not-a-good-sign-for-wall-street/) — *24/7 Wall St. 10:41 AM CT*
 
-### VIX  $24.01  -2.32%
-- [Update: US Equity Indexes Retreat in Midday Trading](https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-retreat-midday-180156281.html) — *MT Newswires 12:01 PM CT*
-- [If the Stock Market Crashes in 2027, History Says These Investors Will Be the Biggest Winners](https://www.fool.com/investing/2026/12/14/if-the-stock-market-crashes-in-2027-history-says-these-investors-will-be-the-biggest-winners/) — *Motley Fool 7:41 AM CT*
-- [Stock Market News for Dec 14, 2026](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-14-133200056.html) — *Zacks 7:32 AM CT*
+### VIX  $25.4  +3.34%
+- [Stock Market News for Dec 15, 2026](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-15-132900279.html) — *Zacks 7:29 AM CT*
+- [MARKETS LIVE: Dow leads market selloff as inflation nerves return](https://www.proactiveinvestors.com/companies/news/1103547/markets-live-small-cap-wrap-insider-buying-major-contracts-and-strong-project-updates-1103547.html) — *Proactive 6:12 AM CT*
+- [Heightened Volatility Readings Suggest a Wild Wall Street Ride](https://www.barrons.com/livecoverage/stock-market-news-today-121526/card/heightened-volatility-readings-suggest-a-wild-wall-street-ride-7dpg9BQE3T2b07WpxStK?siteid=yhoof2&yptr=yahoo) — *Barrons.com 5:15 AM CT*
 
-### SMH  $414.88  -0.55%
-- [2 Cybersecurity Stocks to Buy and 1 AI Software Stock to Avoid as Chip Stocks Slide](https://www.marketbeat.com/articles/2-cybersecurity-stocks-to-buy-and-1-ai-software-stock-to-avoid-as-chip-stocks-slide/?utm_source=yahoofinance&utm_medium=yahoofinance) — *MarketBeat 10:50 AM CT*
+### SMH  $409.58  -2.12%
 
-### XLK  $153.19  -0.65%
-- [Sector Update: Tech Stocks Fall Late Afternoon](https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205456517.html) — *MT Newswires 2:54 PM CT*
-- [Sector Update: Tech Stocks Fall Monday Afternoon](https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-monday-184350073.html) — *MT Newswires 12:43 PM CT*
-- [2 Consumer Staples Stocks Flash Overvaluation Signals After Powerful 2026 Rallies](https://www.marketbeat.com/articles/2-consumer-staples-stocks-flash-overvaluation-signals-after-powerful-2026-rallies/?utm_source=yahoofinance&utm_medium=yahoofinance) — *MarketBeat 9:30 AM CT*
+### XLK  $152.0  -1.31%
+- [Sector Update: Tech Stocks Gain Late Afternoon](https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-gain-afternoon-203541309.html) — *MT Newswires 2:35 PM CT*
+- [The Crash May Only Be Getting Started: 2 ETF Moves to Make Before the Next Leg Down](https://www.marketbeat.com/articles/the-crash-may-only-be-getting-started-2-etf-moves-to-make-before-the-next-leg-down/?utm_source=yahoofinance&utm_medium=yahoofinance) — *MarketBeat 6:35 AM CT*
 
 ---
 ## AI / Semiconductor Sector
 
-### NVDA  $123.62  -0.14%
-- [Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten](https://finance.yahoo.com/markets/article/nvidias-valuation-has-collapsed-and-this-chart-reveals-just-how-brutal-it-has-gotten-102704594.html) — *Yahoo Finance 4:27 AM CT*
-- [DeepSeek's Huawei Chips Challenge US AI Export Controls](https://finance.yahoo.com/video/deepseeks-huawei-chips-challenge-us-ai-export-controls-223010687.html) — *Yahoo Finance Video 4:30 PM CT*
-- [How China's DeepSeek is moving the AI goalposts](https://finance.yahoo.com/video/how-chinas-deepseek-is-moving-the-ai-goalposts-212733345.html) — *Yahoo Finance Video 3:27 PM CT*
+### NVDA  $119.22  -3.69%
+- [Nvidia stock hits lowest level since May 2025](https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html) — *Yahoo Finance Video 3:58 PM CT*
+- [Nvidia stock sinks further, erases 50% of its market cap value since October peak](https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html) — *Yahoo Finance 10:20 AM CT*
+- [Investors weigh 2027 price targets, Nvidia buy-now- pay-later chips, tech leaders at G20](https://finance.yahoo.com/video/investors-weigh-2027-price-targets-nvidia-buy-now--pay-later-chips-tech-leaders-at-g20-184507048.html) — *Yahoo Finance Video 12:45 PM CT*
 
-### AMD  $408.5  -0.64%
-- [Oracle's next move could rattle more than its own stock](https://www.thestreet.com/investing/stocks/oracles-next-move-could-rattle-more-than-its-own-stock) — *TheStreet 9:03 PM CT*
-- [Bloom Energy (BE) Draws Fresh Institutional Attention As AI Data Center Power Theme Builds](https://finance.yahoo.com/technology/ai/articles/bloom-energy-draws-fresh-institutional-012249308.html) — *Simply Wall St. 7:22 PM CT*
-- [AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?](https://www.fool.com/investing/2026/12/14/amd-vs-broadcom-which-artificial-intelligence-ai-chip-stock-is-the-better-buy-for-2027/) — *Motley Fool 7:01 PM CT*
+### AMD  $415.79  +1.07%
+- [Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off](https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/) — *Motley Fool 4:11 PM CT*
+- [Marvell’s (MRVL) Growth Has More Room to Run](https://finance.yahoo.com/technology/articles/marvell-mrvl-growth-more-room-211000245.html) — *TipRanks 3:10 PM CT*
+- [AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027?](https://247wallst.com/investing/2026/12/15/amd-is-up-97-this-year-but-has-tumbled-21-in-the-past-month-can-amd-stock-climb-to-500-before-the-end-of-2027/) — *24/7 Wall St. 1:02 PM CT*
 
-### TSM  $323.2  -0.29%
-- [Taiwan's TSMC reaches record 74% global foundry market share](http://www.intellinews.com/taiwans-tsmc-reaches-record-74-global-foundry-market-share/) — *IntelliNews 7:06 PM CT*
-- [Taiwan Semiconductor Manufacturing vs. ASML: Which AI Stock Will Outperform in 2027?](https://www.fool.com/investing/2026/12/14/taiwan-semiconductor-manufacturing-vs-asml-which-ai-stock-will-outperform-in-2027/) — *Motley Fool 4:05 PM CT*
-- [Nvidia Is Vulnerable. The Case for Another 25% Downside.](https://www.barrons.com/articles/nvidia-stock-ai-technology-chips-593e536e?siteid=yhoof2&yptr=yahoo) — *Barrons.com 12:25 PM CT*
+### TSM  $317.41  -2.23%
+- [TSMC picks Texas for new $22.6 billion chip campus, governor says](https://finance.yahoo.com/technology/articles/tsmc-picks-texas-22-6-032253288.html) — *Reuters 9:22 PM CT*
+- [Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand](https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-hits-200945147.html) — *Simply Wall St. 2:09 PM CT*
+- [Beyond Big Tech: Investment Opportunities for 2027](https://finance.yahoo.com/markets/stocks/articles/beyond-big-tech-investment-opportunities-195200786.html) — *Zacks 1:52 PM CT*
 
-### MRVL  $147.51  -1.12%
-- [Bank of America’s $200 Target Says Marvell’s Selloff Went Too Far](https://www.tikr.com/blog/bank-of-americas-200-target-says-marvells-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261215-2hr8rv67) — *TIKR 4:34 AM CT*
-- [Fabrinet Is Down 31% in 2026 Despite Record Sales: Dead Money, or Due for a Bounce?](https://www.tikr.com/blog/fabrinet-is-down-25-in-2026-despite-record-sales-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261215-gw34vqhw) — *TIKR 4:11 AM CT*
-- [What Marvell Technology Holders Bought Into Before A 75% Run](https://finance.yahoo.com/markets/stocks/articles/marvell-technology-holders-bought-75-070844185.html) — *Simply Wall St. 1:08 AM CT*
+### MRVL  $149.16  -0.51%
+- [Bank of America Sees Deeper Chip Selloff, Names 5 Stocks for 2027 Recovery](https://beincrypto.com/bofa-top-chip-stocks-2027-recovery/?utm_source=yahoo&utm_medium=syndication) — *BeInCrypto 3:30 PM CT*
+- [Nvidia Stock Hits New Low On Relaxed Chip Financing](https://www.investors.com/news/technology/nvidia-stock-new-low-relaxed-chip-financing/?src=A00220&yptr=yahoo) — *Investor's Business Daily 3:16 PM CT*
+- [Dell Technologies vs. Marvell Technology: Which Tech Stock Is a Better Buy for 2027?](https://www.fool.com/coverage/better-buy/2026/12/15/dell-technologies-vs-marvell-technology-which-tech-stock-is-a-better-buy-for-2027/) — *Motley Fool 2:53 PM CT*
 
-### AVGO  $348.12  -1.12%
-- [Broadcom Has Just Piled More Misery on Nvidia Stock Investors](https://www.fool.com/investing/2026/12/15/broadcom-has-just-piled-more-misery-on-nvidia-stock-investors/) — *Motley Fool 3:22 AM CT*
-- [Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain](https://stocktwits.com/news-articles/markets/equity/nscale-reportedly-eyes-arrangements-with-google-nvidia-after-delaying-ipo-amid-financing-strain/cN5UAqnRaGK) — *Stocktwits 11:58 PM CT*
-- [Market Chatter: Nscale Explored Reverse Merger With Ionic Digital for Stock Listing, Cash; Talks Ended Without Deal](https://finance.yahoo.com/markets/stocks/articles/market-chatter-nscale-explored-reverse-010610094.html) — *MT Newswires 7:06 PM CT*
+### AVGO  $349.95  -0.49%
+- [Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data](https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data/) — *Motley Fool 4:38 PM CT*
+- [Prediction: This Will Be Broadcom's Stock Price at the End of 2027](https://www.fool.com/investing/2026/12/15/prediction-this-will-be-broadcoms-stock-price-at-the-end-of-2027/) — *Motley Fool 2:25 PM CT*
+- [Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now?](https://www.fool.com/investing/2026/12/15/is-broadcom-a-smarter-ai-chip-bet-than-nvidia-right-now/) — *Motley Fool 1:20 PM CT*
 
 ---
 ## Market Headlines  *(Reuters · MarketWatch · CNBC)*
-- [China's economy shows continued weakness in November as key economic indicators disappoint](https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html) — *CNBC 9:30 PM CT*
-- [Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her](https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html) — *CNBC 8:21 AM CT*
-- [My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?](https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories) — *MarketWatch 8:15 PM CT*
-- [‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?](https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories) — *MarketWatch 7:15 PM CT*
-- [Cloudflare CEO: AI will make the internet safer, but expect some disruption first](https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html) — *CNBC 6:30 PM CT*
-- [Coalition of 24 states seek to halt federal regulator’s prediction market rule](https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html) — *CNBC 6:06 PM CT*
-- [Oracle beats on earnings and guidance as cloud revenue jumps 80%](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) — *CNBC 5:51 PM CT*
-- [Trump Media shareholders approve merger with cash-strapped nuclear fusion company](https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html) — *CNBC 5:29 PM CT*
-- [Judge dismisses criminal leak case against James Comey](https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html) — *CNBC 4:42 PM CT*
-- [Read the email threatening to end the Lakers' TV deal](https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html) — *CNBC 4:29 AM CT*
-- [Apple delays AI listening features for Apple Watch to 'address feedback'](https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html) — *CNBC 4:27 PM CT*
-- [‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?](https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories) — *MarketWatch 4:15 AM CT*
+- [Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%](https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html) — *CNBC 9:45 AM CT*
+- [SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF](https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html) — *CNBC 9:40 PM CT*
+- [Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang](https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html) — *CNBC 8:54 PM CT*
+- [My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?](https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories) — *MarketWatch 8:30 PM CT*
+- [‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?](https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories) — *MarketWatch 8:15 PM CT*
+- [Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’](https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories) — *MarketWatch 7:35 PM CT*
+- [Japan exports growth in November sharply misses estimates, imports overshoot expectations](https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html) — *CNBC 7:30 PM CT*
+- [Border Patrol agent charged with murder of Alex Pretti in Minneapolis](https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html) — *CNBC 7:16 PM CT*
+- [Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs](https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html) — *CNBC 6:45 AM CT*
+- [‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?](https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories) — *MarketWatch 6:15 PM CT*
+- [Starbucks CEO says the coffee giant's turnaround is gaining steam](https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html) — *CNBC 5:30 PM CT*
+- [What the Uncle Nearest case teaches founders about telling investors the truth](https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html) — *CNBC 5:05 PM CT*
 
 ---
-*Generated 2026-12-15 05:13 CT | last 24h | sources: yfinance + Reuters/MarketWatch/CNBC*
+*Generated 2026-12-16 00:55 CT | last 24h | sources: yfinance + Reuters/MarketWatch/CNBC*
