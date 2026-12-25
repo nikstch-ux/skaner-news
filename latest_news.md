@@ -1,14 +1,10 @@
-# Market News — Thursday December 24 2026 — 01:49 PM CT
+# Market News — Friday December 25 2026 — 01:36 PM CT
 
 **SPY** $740.23  +0.66%  |  **VIX** 14.82  |  **Regime** OK  |  **Portfolio P&L** +$0  |  **Positions** 0
 
-## MARKET ALERTS — 6 priority stories
-- [Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation](https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html) — *CNBC 6:27 PM CT*
-- [U.S., China extend trade truce by six months as Trump weighs AI chip export bill](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html) — *CNBC 4:12 PM CT*
-- [Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand](https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html) — *CNBC 3:02 PM CT*
-- [An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’](https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories) — *MarketWatch 12:00 PM CT*
-- [AI is accelerating cyberattacks — experts warn of even more damage in 2027](https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html) — *CNBC 12:00 AM CT*
-- [Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears](https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories) — *MarketWatch 11:59 AM CT*
+## MARKET ALERTS — 2 priority stories
+- [‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?](https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories) — *MarketWatch 7:30 AM CT*
+- [An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’](https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories) — *MarketWatch 3:03 PM CT*
 
 
 ---
@@ -20,69 +16,60 @@
 ## Market Pulse
 
 ### SPY  $740.23  +0.66%
-- [Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?](https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/) — *24/7 Wall St. 11:13 AM CT*
-- [When Do I Have to Start Taking IRA Withdrawals?](https://www.trefis.com/stock/spy/articles/638383/when-do-i-have-to-start-taking-ira-withdrawals/2026-12-24) — *Trefis 10:55 AM CT*
-- [Down in 2026, This Dividend King Has the Setup to Beat the Market in 2027](https://247wallst.com/investing/2026/12/24/down-in-2026-this-dividend-king-has-the-setup-to-beat-the-market-in-2027/) — *24/7 Wall St. 9:44 AM CT*
+- [Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows](https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/) — *24/7 Wall St. 12:32 PM CT*
+- [They Quit Work at 38 in 1991 With $500,000. Thirty Years of Retirement Later, They Still Had About $1 Million](https://247wallst.com/personal-finance/2026/12/25/they-quit-work-at-38-in-1991-with-500000-thirty-years-of-retirement-later-they-still-had-about-1-million/) — *24/7 Wall St. 10:48 AM CT*
+- [5 Stocks That Historically Rally After Christmas](https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication) — *BeInCrypto 10:32 AM CT*
 
 ### QQQ  $680.84  +0.41%
-- [Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend](https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html) — *MT Newswires 11:12 AM CT*
-- [Can You Retire On The Nasdaq-100 Fund QQQ Alone?](https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24) — *Trefis 10:50 AM CT*
-- [Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell](https://247wallst.com/investing/2026/12/24/nasdaq-composite-today-trade-truce-spurs-tech-before-the-opening-bell/) — *24/7 Wall St. 8:18 AM CT*
+- [Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into](https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/) — *Motley Fool 8:36 AM CT*
+- [$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.](https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217) — *International Business Times 5:11 AM CT*
 
 ### VIX  $14.82  -5.48%
-- [The VIX Butterfly Playbook for Volatility Spikes](https://www.barchart.com/story/news/9425758/the-vix-butterfly-playbook-for-volatility-spikes) — *Barchart 6:00 AM CT*
 
 ### SMH  $448.65  -0.85%
-- [China Trade, Oil Outlooks Lift Wall Street Pre-Bell; Asia, Europe Up](https://finance.yahoo.com/markets/articles/china-trade-oil-outlooks-lift-111330713.html) — *MT Newswires 5:13 AM CT*
-- [Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times](https://247wallst.com/investing/2026/12/23/chip-stocks-have-swung-5-or-more-in-a-day-33-times-in-2026-in-2008-it-happened-23-times/) — *24/7 Wall St. 2:32 PM CT*
 
 ### XLK  $167.56  +0.25%
-- [Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June](https://247wallst.com/investing/2026/12/24/healthcare-stocks-are-beating-tech-in-2026-after-trailing-by-43-points-in-june/) — *24/7 Wall St. 12:32 PM CT*
-- [Sector Update: Tech Stocks Mixed Thursday Afternoon](https://finance.yahoo.com/technology/articles/sector-tech-stocks-mixed-thursday-165842504.html) — *MT Newswires 10:58 AM CT*
-- [Should You Invest in the State Street Technology Select Sector SPDR ETF (XLK)?](https://finance.yahoo.com/markets/stocks/articles/invest-state-street-technology-select-102002610.html) — *Zacks 4:20 AM CT*
 
 ---
 ## AI / Semiconductor Sector
 
 ### NVDA  $141.83  +0.67%
-- [Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.](https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html) — *Yahoo Finance Video 12:37 PM CT*
-- [Will Nvidia be able to hold on to its growth narrative in 2027?](https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html) — *Yahoo Finance Video 12:35 PM CT*
-- [Trump says he'll sign sweeping AI chips export bill: Report](https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html) — *Yahoo Finance 12:33 PM CT*
+- [My Christmas message to investors: Jensen Huang isn't your investment strategy](https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html) — *Yahoo Finance 8:00 AM CT*
+- [Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?](https://www.fool.com/investing/2026/12/25/micron-is-up-225-in-the-past-year-has-the-window-to-buy-the-stock-closed/) — *Motley Fool 1:26 PM CT*
+- [1 Bold Prediction for GE Vernova in 2027](https://www.fool.com/investing/2026/12/25/1-bold-prediction-for-ge-vernova-in-2027/) — *Motley Fool 1:20 PM CT*
 
 ### AMD  $481.1  -1.27%
-- [Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins?](https://www.tikr.com/blog/nvidia-reportedly-gave-spacex-bigger-rebates-in-some-quarters-than-all-other-customers-combined-so-whats-left-for-nvidias-margins?ref=yahoofinance&tlnk=yf-261224-fc69w7w4) — *TIKR 12:50 PM CT*
-- [Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?](https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html) — *Zacks 11:57 AM CT*
-- [AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year](https://247wallst.com/investing/2026/12/24/amd-ceo-lisa-su-sold-40000-shares-at-about-411-this-month-now-the-stock-trades-near-490-and-is-up-129-this-year/) — *24/7 Wall St. 9:51 AM CT*
+- [Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More](https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/) — *24/7 Wall St. 11:47 AM CT*
+- [‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA](https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/) — *24/7 Wall St. 10:05 AM CT*
+- [$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600](https://247wallst.com/investing/2026/12/25/10000-in-amd-became-22460-in-2026-the-same-in-nvidia-is-7600/) — *24/7 Wall St. 9:57 AM CT*
 
 ### TSM  $348.11  -0.94%
-- [Cathie Wood Buys $9 Million of TSMC Stock Ahead of a Big December](https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-191800242.html) — *GuruFocus.com 1:18 PM CT*
-- [Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027.](https://www.fool.com/investing/2026/12/24/taiwan-semiconductor-manufacturing-tsmc-just-posted-another-monster-month-of-sales-here-s-what-it-says-about-2027/) — *Motley Fool 12:05 PM CT*
-- [Marvell's $6.1 Billion Data Center Business Fuels AI Growth](https://finance.yahoo.com/technology/ai/articles/marvells-6-1-billion-data-173727448.html) — *GuruFocus.com 11:37 AM CT*
+- [Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback](https://www.barchart.com/story/news/9437767/taiwan-semiconductor-tsm-stock-makes-a-statistical-case-for-a-comeback) — *Barchart 7:15 AM CT*
+- [5 Best Long-Term Stocks To Buy According to English Capital Management](https://finance.yahoo.com/markets/stocks/articles/5-best-long-term-stocks-034302708.html) — *Insider Monkey 9:43 PM CT*
+- [5 Stocks That Will Make You Rich Over the Next 5 Years](https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html) — *Insider Monkey 8:10 PM CT*
 
 ### MRVL  $160.61  -2.13%
-- [Top Stock Reports for NextEra Energy, Union Pacific & Lockheed Martin](https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-nextera-energy-183100154.html) — *Zacks 12:31 PM CT*
-- [Wall Street ends higher on Christmas Eve on trade optimism, megacap gains](https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html) — *Reuters 12:26 PM CT*
-- [Post Quantum Security Approval Might Change The Case For Investing In Marvell Stock (MRVL)](https://finance.yahoo.com/markets/stocks/articles/post-quantum-security-approval-might-181052117.html) — *Simply Wall St. 12:10 PM CT*
+- [The AI Memory Bottleneck Could Create a Bigger Opportunity for Rambus](https://247wallst.com/investing/2026/12/25/the-ai-memory-bottleneck-could-create-a-bigger-opportunity-for-rambus/) — *24/7 Wall St. 10:33 AM CT*
+- [Marvell Is Up 89% in 2026 Yet Half Off Its High. Jim Cramer Says “Buy Half a Position Right Here”](https://www.tikr.com/blog/marvell-is-up-89-in-2026-yet-half-off-its-high-jim-cramer-says-buy-half-a-position-right-here?ref=yahoofinance&tlnk=yf-261225-gx7f924p) — *TIKR 8:06 AM CT*
+- [Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months](https://247wallst.com/investing/2026/12/25/marvell-still-down-38-over-3-months-despite-recent-rebound-keybanc-analyst-expects-120-gains-within-12-months/) — *24/7 Wall St. 6:37 AM CT*
 
 ### AVGO  $398.38  -0.40%
-- [What Next For Coherent Stock After The Jump?](https://www.trefis.com/stock/cohr/articles/638319/what-next-for-coherent-stock-after-the-jump/2026-12-24) — *Trefis 11:55 AM CT*
-- [Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension](https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/) — *Motley Fool 11:40 AM CT*
-- [Michael Burry Bets Big on Broadcom Stock After Rival Exit](https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-big-broadcom-173847280.html) — *GuruFocus.com 11:38 AM CT*
+- [Buy Broadcom at $398: Why Michael Burry’s Value Math Matters More Than Today’s Multiple](https://247wallst.com/investing/2026/12/25/buy-broadcom-at-398-why-michael-burrys-value-math-matters-more-than-todays-multiple/) — *24/7 Wall St. 11:29 AM CT*
+- [Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?](https://www.tikr.com/blog/broadcom-just-gained-32-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-9r4r34w9) — *TIKR 10:21 AM CT*
+- [The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash](https://247wallst.com/investing/2026/12/25/the-brutal-choice-between-intel-and-broadcom-burn-20b-in-concrete-or-print-45-3b-in-cash/) — *24/7 Wall St. 7:49 AM CT*
 
 ---
 ## Market Headlines  *(Reuters · MarketWatch · CNBC)*
-- [12 anonymous executives predict the events that will shake up sports and media in 2027](https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html) — *CNBC 8:18 AM CT*
-- [Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses](https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html) — *CNBC 7:43 AM CT*
-- [From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap](https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html) — *CNBC 7:15 AM CT*
-- [Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts](https://www.cnbc.com/2026/12/23/trump-farm-bill.html) — *CNBC 4:19 PM CT*
-- [SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits](https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html) — *CNBC 3:55 PM CT*
-- [Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’](https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html) — *CNBC 3:37 PM CT*
-- [My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?](https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories) — *MarketWatch 1:30 PM CT*
-- [SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit](https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories) — *MarketWatch 1:08 PM CT*
-- [I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?](https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories) — *MarketWatch 1:00 PM CT*
-- [From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026](https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html) — *CNBC 12:41 AM CT*
-- [This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond](https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories) — *MarketWatch 12:33 PM CT*
-- [Sound smart at your holiday table with these conversation starters around AI, wealth and more](https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories) — *MarketWatch 12:24 PM CT*
+- [Copper faces a $332 billion mining investment gap even as prices slide](https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html) — *CNBC 8:26 PM CT*
+- [UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says](https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html) — *CNBC 6:22 PM CT*
+- [AI is accelerating cyberattacks. The playbook looks familiar](https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html) — *CNBC 6:00 AM CT*
+- [The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart](https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories) — *MarketWatch 5:30 AM CT*
+- [Business is booming in the year-round Christmas town](https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html) — *CNBC 4:35 PM CT*
+- [Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate](https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories) — *MarketWatch 4:05 AM CT*
+- [Is the stock market open on Christmas? Will the post office deliver mail?](https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories) — *MarketWatch 3:00 PM CT*
+- [I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?](https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories) — *MarketWatch 2:30 PM CT*
+- [I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?](https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories) — *MarketWatch 1:15 PM CT*
+- [Is it fair to ask a family member for a loan right before Christmas?](https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories) — *MarketWatch 12:33 PM CT*
 
 ---
-*Generated 2026-12-24 13:49 CT | last 24h | sources: yfinance + Reuters/MarketWatch/CNBC*
+*Generated 2026-12-25 13:36 CT | last 24h | sources: yfinance + Reuters/MarketWatch/CNBC*
